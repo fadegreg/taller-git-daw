@@ -7,3 +7,6 @@ Fabio de Gregorio Román
 
 Proyecto de prácticas de Git para DAW
 
+=======
+## Descripcion del proyecto
+Estos son los cambios en la rama main
